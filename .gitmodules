@@ -1,0 +1,3 @@
+[submodule "metadrive"]
+	path = dependencies
+	url = https://github.com/metadriverse/metadrive.git
